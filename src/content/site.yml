@@ -1,0 +1,39 @@
+site:
+  name: lauren uba
+  tagline: facilitating inner and outer transformations
+  description: Lauren Uba is a community builder, urbanist, facilitator, and socio-ecological systems transformation activist.
+  base_url:
+  language: en
+
+navigation:
+  - label: home
+    url: /
+  - label: about
+    url: /about/
+  - label: offerings
+    url: /offerings/
+  - label: selected projects
+    url: /selected-work/
+  - label: personal philosophy as visual metaphor
+    url: /philosophy/
+
+social:
+  linkedin: https://www.linkedin.com/in/laurenuba/
+
+footer:
+  email: lauren.a.uba[at]gmail.com
+  copyright: "©2026 by lauren uba :^)"
+  links:
+
+brand:
+  colors:
+    background: "#ede3d6"
+    text: "#363331"
+    accent: "#e0a015"
+    muted: "#8a9a5e"
+    lavender: "#687299"
+    tan: "#c7b394"
+  fonts:
+    heading: Avenir Next, Avenir, Helvetica Neue, Arial, sans-serif
+    body: Avenir Next, Avenir, Helvetica Neue, Arial, sans-serif
+  tone: warm, contemplative, grounded, accessible
